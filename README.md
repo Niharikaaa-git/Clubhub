@@ -161,15 +161,6 @@ created_at       capacity
 5. Run `schema.sql` once against the Render database (using the external connection URL with `psql`).
 6. Open the Render URL and test signup, event creation and registration.
 
-## Screenshots
-
-| Student view | Admin view |
-|---|---|
-| ![Student](screenshots/student.png) | ![Admin](screenshots/admin.png) |
-
-| Event details | Attendee list |
-|---|---|
-| ![Details](screenshots/details.png) | ![Attendees](screenshots/attendees.png) |
 
 ## Future improvements
 
