@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClubHub</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="/">Club<span>Hub</span></a>
+  <nav id="nav"></nav>
+</header>
+<div id="msg" role="status"></div>
+
+<section class="hero">
+  <div class="hero-text">
+    <h2 id="hero-title"></h2>
+    <p id="hero-sub"></p>
+    <div id="stats"></div>
+  </div>
+  <div id="auth" class="panel" hidden>
+    <h3 id="auth-title">Log in</h3>
+    <input id="name" placeholder="Full name" autocomplete="name" hidden>
+    <input id="email" type="email" placeholder="Email" autocomplete="email">
+    <input id="password" type="password" placeholder="Password (8+ characters)" autocomplete="current-password">
+    <input id="adminCode" placeholder="Admin code (leave empty if you are a student)" hidden>
+    <button id="auth-submit" class="wide">Log in</button>
+    <button id="auth-toggle" class="link">New here? Create an account</button>
+  </div>
+</section>
+
+<main>
+  <section id="admin" class="panel" hidden>
+    <details id="create">
+      <summary>+ New event</summary>
+      <div class="grid">
+        <input id="e-title" placeholder="Event title">
+        <input id="e-location" placeholder="Location">
+        <input id="e-date" type="datetime-local">
+        <input id="e-capacity" type="number" min="1" placeholder="Number of seats">
+        <textarea id="e-desc" placeholder="What is this event about?"></textarea>
+      </div>
+      <button id="e-create">Create event</button>
+    </details>
+  </section>
+
+  <section>
+    <div class="toolbar">
+      <input id="search" type="search" placeholder="Search events or locations">
+      <div id="chips"></div>
+    </div>
+    <div id="events"></div>
+  </section>
+</main>
+<footer>ClubHub · built with Node.js, Express and PostgreSQL</footer>
+<script src="app.js"></script>
+</body>
+</html>
