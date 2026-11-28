@@ -1,12 +1,8 @@
 # ClubHub
 
 A full-stack event management and registration platform for college clubs. Admins create events and manage attendees; students browse events, register in one click and get a confirmation email.
-
-**Live demo:** _add your Render link here_
-**Admin demo login:** _optional: add a demo admin email and password for recruiters_
-
-![ClubHub home page](screenshots/home.png)
-
+admin code: letmein123
+ 
 ## Why I built it
 
 Clubs often collect sign-ups through WhatsApp messages and Google Forms. Nobody knows how many seats are left, people register twice, and organisers count names by hand. ClubHub puts everything in one place: live seat counts, duplicate protection, attendee lists and email confirmations. The idea comes from coordinating events as Design Team Lead at my college's international club.
