@@ -1,7 +1,7 @@
 # ClubHub
 
 A full-stack event management and registration platform for college clubs. Admins create events and manage attendees; students browse events, register in one click and get a confirmation email.
-admin code: letmein123
+
  
 ## Why I built it
 
