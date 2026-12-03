@@ -69,7 +69,7 @@ clubhub/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/clubhub.git
+   git clone https://github.com/Niharikaaa-git/clubhub.git
    cd clubhub
    ```
 
